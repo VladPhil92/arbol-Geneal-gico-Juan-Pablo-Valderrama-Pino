@@ -402,7 +402,7 @@ La posible conexión con ramas **Valderrama Tobón**, incluida la línea de Serg
 ## Documentos prioritarios P0 — orden actualizado
 
 1. **Bautismo de Celia Ordóñez, ca.1859, San Laureano** — decidir `Bretón` vs. `Benítez`.
-2. **Matrimonio Ricardo Valderrama × Celia Ordóñez, ca.1875–1880** — potencialmente identifica padres de ambos.
+2. **Matrimonio Ricardo Valderrama × Celia Ordóñez, fecha candidata 26 nov. 1875** — potencialmente identifica padres de ambos.
 3. **Bautismos de Francisco Alcides, Isabel, Carlos y otros Valderrama Ordóñez** — controles independientes de nombres parentales.
 4. **Matrimonio Inés Valderrama Ordóñez × Eugenio Andrade Suescún**.
 5. **Matrimonio Isabel Valderrama Ordóñez × Abdón Espinosa Uribe, 16 ene.1918**.
@@ -434,3 +434,11 @@ La investigación fortalece de manera notable el **contexto histórico** del lin
 El tramo `Ricardo × Celia → Mario` está ahora mejor delimitado que antes, pero también más críticamente depurado: **la mayor precisión no consiste en tener más certezas, sino en saber exactamente qué afirmaciones requieren prueba primaria**.
 
 La siguiente gran mejora del árbol depende de localizar las imágenes sacramentales de **San Laureano**, especialmente el bautismo de Celia y el matrimonio Ricardo × Celia, y de continuar en paralelo con el Libro 2 de Tasco para Félix.
+
+## Actualización probatoria — 11 de diciembre de 2026
+
+El *Boletín de Historia y Antigüedades* n.º 743, p. 1165, identifica a María Valderrama como hija de Ricardo Valderrama y Celia Ordóñez, esposa de Eusebio García Benítez y madre de Lucila García Valderrama. Corroboración histórica secundaria (B); no prueba filiación de Mario ni resuelve los apellidos de Ricardo y Celia. [Fuente](https://academiahistoria.org.co/boletines/BHA-743.pdf#page=235).
+
+Fecha matrimonial candidata: **26 de noviembre de 1875, San Laureano**, según FamilySearch GMZY-XZB y Geneanet; independencia de los árboles no establecida. Una tesis UIS identifica rollos 1523705, 1523706 y 1523778, sin determinar aún el rollo exacto para 1875. Geneanet atribuye a Ricardo defunción 7 de abril de 1925 y microfilm 001523780; sin acta revisada. Consultar necrologías de 1925 y 1929 en Vanguardia Liberal, conservada en el Archivo Histórico Regional UIS. Mantener los conflictos nominales y la cadena canónica sin cambios.
+
+Expediente: [Fase San Laureano](../investigacion/fase-san-laureano-control-colateral-2026-12-11.md).
