@@ -120,7 +120,7 @@ Atribuido como hijo de Ricardo Mutis Troyano y Dolores Rosa Collazos Puyana. Cas
 
 ### Estado
 
-**D:** pendiente de documentación primaria.
+**B histórica provisional (Harker, 1937):** pendiente de cotejo del impreso y documentación primaria.
 
 ## Dolores Rosa Mutis Uribe
 
@@ -128,7 +128,7 @@ Atribuida como hija de Luis Eduardo Mutis Collazos y Eloísa Uribe. Casó con **
 
 ### Estado
 
-- Luis Eduardo → Dolores Rosa: **D**, pendiente de partida primaria.
+- Luis Eduardo → Dolores Rosa: **B histórica provisional (Harker, 1937)**, pendiente de cotejo del impreso y partida primaria.
 - Dolores Rosa → Mario Gerardo: **C + corroboración secundaria**, pendiente de registro civil/bautismo de Mario Gerardo.
 
 ## Rama de Álvaro Mutis Jaramillo
@@ -184,3 +184,7 @@ Evitar: **“descendiente de José Celestino Mutis”**.
 ## Expediente relacionado
 
 Véase [`../investigacion/conexion-jose-celestino-mutis.md`](../investigacion/conexion-jose-celestino-mutis.md) para la matriz de evidencia detallada.
+
+## Actualización probatoria — Fase IV, 11 de diciembre de 2026
+
+La transcripción de Simón S. Harker, «Los Mutis», *Estudio*, nros. 61–64 (1937), pp. 11–24, respalda expresamente Facundo–Ricardo Mutis Troyano, Ricardo y Dolores Rosa Collazos–Luis Eduardo, Luis Eduardo y Eloísa Uribe–Dolores Rosa, y matrimonio Dolores Rosa–Mario Valderrama Ordóñez. Clasificación B histórica provisional, pendiente de cotejar impreso y obtener actas; no se acredita por esta fuente la filiación de Mario Gerardo. Ricardo falleció según Harker en junio de 1885 y Dolores Rosa Collazos en julio de 1936. Otro Luis Eduardo, hijo de Facundo Mutis Troyano, falleció en 1879 y no debe fusionarse con Luis Eduardo Mutis Collazos. [Expediente y fuentes](../investigacion/fase-iv-harker-mutis-validacion-2026-12-11.md).
