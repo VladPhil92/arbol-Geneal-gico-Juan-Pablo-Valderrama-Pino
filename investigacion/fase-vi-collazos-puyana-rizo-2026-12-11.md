@@ -1,0 +1,28 @@
+# Fase VI — Collazos–Mejía, Puyana–Rizo y control de identidades
+Fecha: 2026-12-11. Continúa [Fase V](fase-v-collazos-puyana-uribe-2026-12-11.md). Estado: fuentes secundarias y expedientes candidatos; no se han leído actas originales ni se han enviado solicitudes.
+
+## 1. Martiniano: padres candidatos y matrimonio
+Geneanet, árbol distrihost, atribuye al candidato José Martiniano Collazos Mejía los padres Pedro José Collazos y Francisca Mejía. El mismo árbol da 1820–1920, incompatible con la hoja de servicios iniciada en 1820 y la muerte documentada en 1854. Clasificación D/X para filiación: no fusionar automáticamente. Árbol parishen sitúa matrimonio con Celmira el 12-03-1841 y defunción 1854 en Bucaramanga; fedegrifo coincide en fecha matrimonial y señala San Laureano, pero repite fechas vitales incompatibles. Independencia no demostrada. Buscar matrimonio de marzo 1841, viudez previa, naturalidad y padres. No extrapolar edad de Celmira (1825 es secundaria).
+- https://es.geneanet.org/fonds/individus/?go=1&nom=COLLAZOS&page=3&prenom=Jose&size=40
+- https://es.geneanet.org/fonds/individus/?go=1&nom=COLLAZOS&page=2&prenom=Jose&size=40
+- https://es.geneanet.org/fonds/individus/?go=1&nom=COLLAZOS&page=1&prenom=Jose&size=30
+Gaceta Judicial VI (1891), p. digital 136, dictamen del 12-03-1891, identifica además a Juana Rosa Florencia y José Félix María como hijos de Martiniano con partidas en folio 4 del expediente. La ubicación del extracto en el dictamen sobre primer matrimonio sugiere esa rama, pero revisar actas para asignar madre. Narciso sí es identificado explícitamente como hijo de Rosa Bucheli/Buchelli. La petición judicial no es por sí misma la sentencia definitiva. Texto extraído consultado, captura página 135 falló. https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO%20PP/GACETA%20JUDICIAL/GJ%20VI%20n.%C2%B0%200261-0311%20%281891%29.pdf#page=136
+
+## 2. Puyana: padres y abuelos candidatos
+Genealogías de Colombia AFAGKN identifica a Celmira como hija de Francisco Antonio Puyana Rizo y Josefa Benítez Martín Nieto de Paz. Clasificación D/B secundaria. Geneanet registra a la pareja y sitúa su matrimonio en 1806; otros perfiles atribuyen descendencia anterior a 1806, verificar cronología. El perfil de Nepomucena Puyana Rizo (FamilySearch GWM1-36G) incluye Francisco Antonio (1768–1851) como hermano, con padres Lorenzo Joseph Puyana de las Heras y Mantilla de los Ríos y Bárbara Rizo Peñaloza. Genealogías de Colombia atribuye a Francisco los padres Lorenzo José Puyana Mantilla (14-02-1742, Girón) y Bárbara Rizo Acevedo, casados 12-07-1768 en Bucaramanga. Geneanet da 1772 para Francisco. Conflictos: 1768/1772 para Francisco; 1730/1742/1743 para Lorenzo; Rizo Acevedo/Peñaloza para Bárbara. No adoptar la larga cadena europea que la ficha AFAGKN presenta con secuencias cronológicas imposibles (David 1829 antes de Lorenzo 1742).
+- https://genealogiasdecolombia.co/persona/celmira-puyana-benitez-AFAGKN
+- https://es.geneanet.org/fonds/individus/?categories_1__arbres__=arbres&categories_2__arbres%23utilisateur__=arbres%23utilisateur&go=1&nom=MARTIN+NIETO&sourcename%5B0%5D=distrihost
+- https://ancestors.familysearch.org/es/GWM1-36G/nepomucena-puyana-rizo-1779-1877
+- https://genealogiasdecolombia.co/persona/barbara-rizo-acevedo-TMTDDF
+- https://gw.geneanet.org/aanitadelbosque?lang=en&n=puyana+benitez&p=francisca
+Historia básica de Bucaramanga (Editorial UIS, copia textual https://pdfcoffee.com/historia-basica-de-bucaramanga-version-de-la-editorial-uis-5-pdf-free.html ) menciona Francisco Puyana Rizo entre regidores de 1823. Corrobora identidad histórica nominal, no la paternidad de Celmira.
+
+## 3. Dolores Rosa: dos matrimonios y conflicto de cronología
+Geneanet caestevez atribuye matrimonio de Juan Nepomuceno Ricardo Mutis Troyano con Guadalupe Dolores Rosa Collazos Puyana en 1875; nombres ampliados y fecha secundarios. https://es.geneanet.org/fonds/individus/?go=1&nom=MUTIS+TROYANO&place__0__=Bucaramanga&size=50
+FamilySearch LRWC-G7G (Gregorio Daniel Martínez Serrano) sitúa matrimonio con Guadalupe Dolores Rosa Collazos Puyana (nacimiento candidato 1849) el 02-12-1886 en San Laureano; 11 fuentes listadas en el perfil del marido, no todas leídas. Perfil de esposa L58P-DWR requiere acceso y no pudo inspeccionarse. https://ancestors.familysearch.org/en/LRWC-G7G/gregorio-daniel-mart%C3%ADnez-serrano-1847
+Genealogías de Colombia presenta el matrimonio Martínez como primero y Mutis como segundo, pero Harker fecha muerte de Ricardo Mutis en junio 1885; la misma base atribuye a Leonardo Martínez Collazos nacimiento en 1884, mientras FamilySearch propone 1887 para José Antonio Leonardo Elías. No adoptar el orden de matrimonios ni fusionar hijos sin actas. Hipótesis de viudez y segundas nupcias 1886 plausible, no demostrada. Buscar las dos partidas y bautismos de hijos como controles.
+- https://genealogiasdecolombia.co/persona/dolores-rosa-collazos-puyana-TNGMDT
+- https://es.scribd.com/document/893738230/Los-Mutis
+
+## 4. Orden documental
+P0 San Laureano: matrimonio 12-03-1841 (rollo 1523705 candidato por cobertura), bautismo Dolores 1849 ± 2 años; matrimonio Mutis–Collazos 1875 (rollos 1523706/1523778 candidatos); matrimonio Martínez–Collazos 02-12-1886; actas de Ricardo Mutis (1885), Dolores (1936). P1 bautismo Celmira ca.1825; matrimonio Puyana–Benítez ca.1806; matrimonio Lorenzo–Bárbara 12-07-1768; partidas de los hijos de ambos matrimonios de Martiniano (expediente 1891 f.4, Pasto); sucesiones y hojas de servicio. Mantener Eloísa Uribe y Luis Valderrama Castro abiertos. La nueva evidencia no permite acreditar nuevos ancestros canónicos. Registrar cada acta con folio, imagen, transcripción y cotejo cronológico.
