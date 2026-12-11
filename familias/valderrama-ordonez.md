@@ -442,3 +442,9 @@ El *Boletín de Historia y Antigüedades* n.º 743, p. 1165, identifica a María
 Fecha matrimonial candidata: **26 de noviembre de 1875, San Laureano**, según FamilySearch GMZY-XZB y Geneanet; independencia de los árboles no establecida. Una tesis UIS identifica rollos 1523705, 1523706 y 1523778, sin determinar aún el rollo exacto para 1875. Geneanet atribuye a Ricardo defunción 7 de abril de 1925 y microfilm 001523780; sin acta revisada. Consultar necrologías de 1925 y 1929 en Vanguardia Liberal, conservada en el Archivo Histórico Regional UIS. Mantener los conflictos nominales y la cadena canónica sin cambios.
 
 Expediente: [Fase San Laureano](../investigacion/fase-san-laureano-control-colateral-2026-12-11.md).
+
+### Fase III — control de fuentes de defunción y matrimonio de Mario
+
+El perfil GMZY-XZB enlaza una entrada necrológica de Bogotá, aunque atribuye la muerte de Celia a Bucaramanga. La colección [5000257](https://www.familysearch.org/es/search/collection/5000257) procede de la Secretaría de Salud de Bogotá: verificar identidad, lugar y fecha de muerte antes de resolver la discrepancia. No se obtuvo la entrada individual.
+
+Geneanet propone José Mario/Mario (19 enero o 12 febrero de 1905) y matrimonio en 1930 con Victoria Dolores Rosa Mutis Uribe; la fecha de nacimiento atribuida a ella oscila entre 12 abril 1912 y 10 noviembre 1917. Son pistas secundarias contradictorias, no identificaciones cerradas. Priorizar matrimonio 1930, bautismos y sucesiones 1925–1935. AHR-UIS conserva los fondos pertinentes, sin expediente nominal localizado. Véase [Fase III](../investigacion/fase-sucesiones-necrologias-mario-2026-12-11.md).
